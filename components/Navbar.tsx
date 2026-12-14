@@ -53,6 +53,16 @@ export default function Navbar({ lang, contentFolders }: NavigationBarProps) {
     sv: 'Öppna navigeringsmenyn',
     en: 'Open navigation menu',
   }[lang]
+  const navTitle = {
+    fi: 'Navigointivalikko',
+    sv: 'Navigeringsmeny',
+    en: 'Navigation Menu',
+  }[lang]
+  const closeLabel = {
+    fi: 'Sulje valikko',
+    sv: 'Stäng menyn',
+    en: 'Close menu',
+  }[lang]
 
   const NavbarBrand = () => (
     <div className="flex items-center justify-center text-white">
@@ -161,9 +171,13 @@ export default function Navbar({ lang, contentFolders }: NavigationBarProps) {
             <Menu size={24} aria-hidden="true" />
           </span>
         </SheetTrigger>
-        <SheetContent side="left" className="w-[300px] bg-tk-red border-r-0 p-0">
+        <SheetContent
+          side="left"
+          closeLabel={closeLabel}
+          className="w-[300px] bg-tk-red border-r-0 p-0"
+        >
           <SheetHeader className="p-4">
-            <SheetTitle className="text-white sr-only">Navigation Menu</SheetTitle>
+            <SheetTitle className="text-white sr-only">{navTitle}</SheetTitle>
           </SheetHeader>
           <div className="flex flex-col space-y-4">
             <div className="p-4">
