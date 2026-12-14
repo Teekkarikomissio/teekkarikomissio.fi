@@ -27,6 +27,7 @@ export default async function MarkdownPage({
           className="w-screen min-h-iFrameHeight"
           src={page.meta.iframe}
           height="1337"
+          title={page.meta.title || 'Embedded content'}
         ></iframe>
       )
     }
