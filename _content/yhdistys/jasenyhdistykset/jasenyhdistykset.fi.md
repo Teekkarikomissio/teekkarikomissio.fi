@@ -1,13 +1,14 @@
 ---
 title: Jäsenyhdistykset
 ---
+
 ## Jäsenyhdistykset
 
-Teekkarikomissiolla on kymmenen jäsentä - Turussa toimivat teekkariyhdistykset. Jokainen Digit ry:n, Nucleus ry:n, Adamas ry:n, Machina ry:n, Asklepio ry:n, Optima ry:n, Efficio ry:n, Fermentus ry:n, Datateknologerna vid Åbo Akademi rf:n tai Kemistklubben vid Åbo Akademi rf:n äänioikeutettu jäsen on siis automaagisesti oikeutettu osallistumaan TK:n toimintaan!
+Teekkarikomissiolla on kymmenen jäsentä - Turussa toimivat teekkariyhdistykset. Jokainen Datateknologerna vid Åbo Akademi rf:n, Kemistklubben vid Åbo Akademi rf:n, Digit ry:n, Nucleus ry:n, Materiaalitekniikan kilta Adamas ry:n, Konetekniikan kilta Machina ry:n, Asklepio ry:n, Turun yliopiston automaatiotekniikan kilta Optima ry:n, Tuotantotalouden kilta Efficio ry:n ja Fermentus ry:n äänioikeutettu jäsen on siis automaagisesti oikeutettu osallistumaan TK:n toimintaan!
 
 ### **[Kemistklubben vid Åbo Akademi rf](https://kemistklubben.org/)**
 
-![KK](/logos/logo-kk.png)
+![Kemistklubben](/logos/logo-kk.png)
 
 Viralliselta nimeltään Kemistklubben vid Åbo Akademi rf on ainejärjestö sekä Åbo Akademin kemian että kemian- ja prosessitekniikan opiskelijoille. Yhdistys on perustettu 1923 ja näin ollen Turun vanhin teekkarikilta.
 
@@ -21,11 +22,11 @@ Kotisivut: [Kemistklubben](https://kemistklubben.org/)
 
 Instagram: @kemistklubben
 
-Sähköposti: [kk(at)abo.fi](mailto:kk@abo.fi) 
+Sähköposti: [kk(at)abo.fi](mailto:kk@abo.fi)
 
 ### **[Datateknologerna vid Åbo Akademi rf](https://datateknologerna.org/)**
 
-![Date](/logos/logo-date.png)
+![DaTe](/logos/logo-date.png)
 
 Viralliselta nimeltään Datateknologerna vid Åbo Akademi rf on Åbo Akademin tietotekniikan opiskelijoiden ainejärjestö, joka on perustettu vuonna 1999.
 
@@ -37,7 +38,7 @@ Esimerkkejä killan tärkeistä tapahtumista ovat excursiot, sitsit, vuosijuhlat
 
 Kotisivut: [Datateknologerna](https://datateknologerna.org/)
 
-Instagram: @datateknologerna 
+Instagram: @datateknologerna
 
 Sähköposti: [date(at)abo.fi](mailto:date@abo.fi)
 
@@ -51,11 +52,11 @@ Digitin jäsenet tunnistaa DaTen tapaan mustista haalareista valkoisilla painatu
 
 Digitin kerhotoiminta on varsin aktiivista. Muiden muassa lautapelikerho, neulontaseura, leffakerho ja e-pelikerho järjestävät vapaa-ajan toimintaa jäsenille. Lajikokeilut, CampusSportin turnaukset ja kyykkä nauttivat myös jäsenistön suosiota. Yksi vuoden tärkeimmistä tapahtumista on Titeenien Taistot, jolloin tietoteekkarit ympäri Suomea kokoontuvat yhteen. Muita tärkeitä tapahtumia ovat teekkariwappu, vuosijuhlat ja akateemisen kyykän MM-kilpailut.
 
-Kotisivut: [Digit ry](https://digit.fi/) 
+Kotisivut: [Digit ry](https://digit.fi/)
 
-Instagram: @digiteekkari 
+Instagram: @digiteekkari
 
-Sähköposti: [digit(at)utu.fi](mailto:hallitus@digit.fi) 
+Sähköposti: [digit(at)utu.fi](mailto:hallitus@digit.fi)
 
 ### **[Nucleus ry](https://nucleus.fi/)**
 
@@ -73,7 +74,7 @@ Kotisivut: [Nucleus ry](https://nucleus.fi/)
 
 Instagram: @nucleus_ry
 
-Sähköposti: nucleus(at)utu.fi 
+Sähköposti: nucleus(at)utu.fi
 
 ### **[Adamas ry](https://adamas.fi/)**
 
@@ -85,11 +86,11 @@ Adamaksen jäsenet tunnistaa vaaleansinisistä (baby blue) haalareista mustilla 
 
 Vuoden tärkeimpiä tapahtumia ovat mm. excursiot, vuosijuhlat, teekkariwappu, akateemisen kyykän MM-kilpailut ja Kemiat Kohtaa, joka kokoaa yhteen kemian alan sisarkillat ympäri Suomen. Syksyllä 2025 järjestetään Turussa Materiamittelöt materiaaliteekkareille.
 
-Kotisivut: [Adamas ry](https://www.adamas.fi/) 
+Kotisivut: [Adamas ry](https://www.adamas.fi/)
 
 Instagram: @adamas.ry
 
-Sähköposti: [adamas(at)utu.fi](mailto:adamas@utu.fi) 
+Sähköposti: [adamas(at)utu.fi](mailto:adamas@utu.fi)
 
 ### **[Machina ry](https://machina.fi/)**
 
@@ -105,7 +106,7 @@ Kotisivut: [Machina ry](https://machina.fi/)
 
 Instagram: @machina.ry
 
-Sähköposti: [machina-hallitus(at)lists.utu.fi](mailto:machina-hallitus@lists.utu.fi) 
+Sähköposti: [machina-hallitus(at)lists.utu.fi](mailto:machina-hallitus@lists.utu.fi)
 
 ### **[Asklepio ry](https://asklepio.fi/)**
 
@@ -131,13 +132,13 @@ Optiman jäsenet tunnistaa beigen värisistä haalareista mustilla painatuksilla
 
 Tomaattisitsit on jo Optiman ensimmäisten vuosien aikana vakiintunut tapahtuma.
 
-Kotisivut: [Optima ry](https://optimary.fi/website/etusivu/) 
+Kotisivut: [Optima ry](https://optimary.fi/website/etusivu/)
 
 Instagram: @optima.ry
 
 Sähköposti: [optima(at)utu.fi](mailto:optima@utu.fi)
 
-### **[Efficio ry](https://https://www.instagram.com/efficio.ry/)**
+### **[Efficio ry](www.efficio.fi)**
 
 ![Efficio](/logos/efficion-logo-bw.png)
 
@@ -145,13 +146,13 @@ Efficio, Turun yliopiston tuotantotalouden opiskelijoiden kilta Efficio ry viral
 
 Efficion jäsenet tunnistaa tumman vihreistä haalareista valkoisilla painatuksilla.
 
-Kotisivut: [efficio ry](https://www.efficio.fi/) 
+Kotisivut: [efficio ry](https://www.efficio.fi/)
 
-Instagram: @efficio.ry 
+Instagram: @efficio.ry
 
 Sähköposti: [hallitus(at)efficio.fi](mailto:hallitus@efficio.fi)
 
-### **[Fermentus ry](https://www.instagram.com/fermentus.ry/)**
+### **[Fermentus ry](https://www.fermentus.fi/)**
 
 ![Fermentus](/logos/logo-fermentus.svg)
 

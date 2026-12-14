@@ -3,15 +3,15 @@ title: Member associations
 ---
 ## Member associations
 
-Teekkarikomissio has ten members – The Technical Student Associations in Turku. Every member of Digit ry, Nucleus ry, Adamas ry, Machina ry, Asklepio ry, Optima ry, Efficio ry, Fermentus ry, Datateknologerna vid Åbo Akademi rf or Kemistklubben vid Åbo Akademi rf with voting rights is therefore automatically entitled to participate in the TK activities!
+Teekkarikomissio has ten members – The Technical Student Associations in Turku. Every member of Datateknologerna vid Åbo Akademi rf, Kemistklubben vid Åbo Akademi rf, Digit ry, Nucleus ry, Materiaalitekniikan kilta Adamas ry, Konetekniikan kilta Machina ry, Asklepio ry, Turun yliopiston automaatiotekniikan kilta Optima ry, Tuotantotalouden kilta Efficio ry or Fermentus ry with voting rights is therefore automatically entitled to participate in the TK activities!
 
 ### **[Kemistklubben vid Åbo Akademi rf](https://kemistklubben.org/)**
 
-![KK](/logos/logo-kk.png)
+![Kemistklubben](/logos/logo-kk.png)
 
 Kemistklubben, Kemistklubben vid Åbo Akademi rf by its official name, is a student association for chemistry students but also chemical and process engineering students at Åbo Akademi University. Kemistklubben was founded in 1923 and it’s the oldest one of the engineering student associations in Turku.
 
-Kemisklubben shares a guild room at Aurum with Sigma, Quantum and Biologica. However, guild members can usually be found in Aurum's TFIF&TEK lounge where the board offers coffee from monday to thursday. Axels (men) and Stinas (women), as the members call themselves, can be identified by their self-dyed tropical green overalls with figures Axel and Stina printed on the back.
+Kemistklubben shares a guild room at Aurum with Sigma, Quantum and Biologica. However, guild members can usually be found in Aurum's TFIF&TEK lounge where the board offers coffee from monday to thursday. Axels (men) and Stinas (women), as the members call themselves, can be identified by their self-dyed tropical green overalls with figures Axel and Stina printed on the back.
 
 Traditional events include for example themed sitz parties, excursions at home and abroad, FIA Cup, the company exhibition ASINDA (Axels och Stinas industridag) and the annual ball week. Kemistklubben has links with sister guilds in Sweden (Kungliga Tekniska Högskolan KTH in Stockholm) and Norway (Høiskolens Chemikerforening HC in Trondheim). It is customary to visit each other during their annual ball weeks.
 
@@ -19,13 +19,13 @@ Members of Kemistklubben are also automatically members of the independent assoc
 
 Website: [Kemistklubben](https://kemistklubben.org/)
 
-Instagram: @kemistklubben 
+Instagram: @kemistklubben
 
-Email: [kk(at)abo.fi](mailto:kk@abo.fi) 
+Email: [kk(at)abo.fi](mailto:kk@abo.fi)
 
 ### **[Datateknologerna vid Åbo Akademi rf](https://datateknologerna.org/)**
 
-![Date](/logos/logo-date.png)
+![DaTe](/logos/logo-date.png)
 
 DaTe, Datateknologerna vid Åbo Akademi rf by its official name, is a student association for computer engineering students at Åbo Akademi University. DaTe was founded in 1999.
 
@@ -37,25 +37,25 @@ There are a few examples of the most important events for DaTe like excursions, 
 
 Website: [Datateknologerna](https://datateknologerna.org/)
 
-Instagram: @datateknologerna 
+Instagram: @datateknologerna
 
-Email: [date(at)abo.fi](mailto:date@abo.fi) 
+Email: [date(at)abo.fi](mailto:date@abo.fi)
 
 ### **[Digit ry](https://digit.fi/)**
 
 ![Digit](/logos/logo-digit.png)
 
-Digit ry is a student association for computer engineering students at University of Turku. Digit was founded in 1999 and it’s the oldest one of the engineering student associations at University of Turku. It’s also the biggest engineering guild measured in number of members.
+Digit ry is a student association for computer engineering students at University of Turku. Digit was founded in 1999 and it’s the first engineering student association at University of Turku. It’s also the biggest engineering guild measured in number of members.
 
 The members can be identified by their black overalls with white prints and a yellow logo on back. The board of Digit is available at their guild room once a week. The room is shared with the association for the information science students Asteriski and it is open for members every day.
 
 Digit has a wide range of various clubs. For instance, board game club, knitting club, movie club and e-game club arrange leisure activities for members. Testing different sports, attending CampusSport tournaments and playing kyykkä are also popular activities. As well as being important to DaTe, Titeenien Taistot is a big deal for Digit when the computer engineering students around Finland get together. Teekkari Wappu, annual balls and the world championships in academic kyykkä are some other important events.
 
-Website: [Digit ry](https://digit.fi/) 
+Website: [Digit ry](https://digit.fi/)
 
-Instagram: @digiteekkari 
+Instagram: @digiteekkari
 
-Email: [digit(at)utu.fi](mailto:hallitus@digit.fi) 
+Email: [digit(at)utu.fi](mailto:hallitus@digit.fi)
 
 ### **[Nucleus ry](https://nucleus.fi/)**
 
@@ -85,11 +85,11 @@ Members can be identified by their light blue (baby blue) overalls decorated wit
 
 The most important events of the year are excursions, annual ball, Teekkari Wappu, the world championships in academic kyykkä and Kemiat Kohtaa that brings together all the Finnish sister associations in chemistry. In autumn 2025 Materiamittelöt will be arranged for material engineering students in Turku.
 
-Website: [Adamas ry](https://www.adamas.fi/) 
+Website: [Adamas ry](https://www.adamas.fi/)
 
 Instagram: @adamas.ry
 
-Email: [adamas(at)utu.fi](mailto:adamas@utu.fi) 
+Email: [adamas(at)utu.fi](mailto:adamas@utu.fi)
 
 ### **[Machina ry](https://machina.fi/)**
 
@@ -119,7 +119,7 @@ Website: [Asklepio](https://www.asklepio.fi/)
 
 Instagram: @asklepio.ry
 
-Email: asklepio(at)utu.fi 
+Email: [hallitus@asklepio.fi](mailto:hallitus@asklepio.fi)
 
 ### **[Optima ry](https://optimary.fi/)**
 
@@ -127,17 +127,17 @@ Email: asklepio(at)utu.fi
 
 Optima ry is a student association for automation technology students at University of Turku. Optima was founded in autumn 2023.
 
-Members can be identified by their pale brown overalls decorated with black sponsor prints and a logo on back. Optima is sharing a guild room with Asklepio in Agoras basement.
+Members can be identified by their beige overalls decorated with black sponsor prints and a logo on back. Optima is sharing a guild room with Asklepio in Agoras basement.
 
 The Tomato Sitz has become a traditional event already under the first years.
 
-Website: [Optima ry](https://optimary.fi/website/etusivu/) 
+Website: [Optima ry](https://optimary.fi/website/etusivu/)
 
 Instagram: @optima.ry
 
-Email: [optima(at)utu.fi](mailto:optima@utu.fi) 
+Email: [optima(at)utu.fi](mailto:optima@utu.fi)
 
-### **[Efficio ry](https://https://www.instagram.com/efficio.ry//)**
+### **[Efficio ry](www.efficio.fi)**
 
 ![Efficio](/logos/efficion-logo-bw.png)
 
@@ -145,17 +145,17 @@ Efficio, Turun yliopiston tuotantotalouden opiskelijoiden kilta Efficio ry by it
 
 Members can be identified by their dark green overalls with white printings.
 
-Website: [efficio ry](https://www.efficio.fi/) 
+Website: [efficio ry](https://www.efficio.fi/)
 
-Instagram: @efficio.ry 
+Instagram: @efficio.ry
 
 Email: [hallitus(at)efficio.fi](mailto:hallitus@efficio.fi)
 
-### **[Fermentus ry](https://www.instagram.com/fermentus.ry/)**
+### **[Fermentus ry](https://www.fermentus.fi/)**
 
-![Fermentus](/logos/logo-fermentus.png)
+![Fermentus](/logos/logo-fermentus.svg)
 
-Fermentus ry is a student association for food development students at University of Turku. Fermentus was founded in spring 2025.
+Fermentus ry is a student association for food technology students at University of Turku. Fermentus was founded in spring 2025.
 
 Members can be identified by their pink overalls that are lighter than Machinas overalls.
 
