@@ -3,15 +3,15 @@ title: Medlemsföreningar
 ---
 ## Medlemsföreningar
 
-Teknologkommissionen har tio medlemmar, nämligen de teknologföreningar som har sin verksamhet i Åbo. Varje röstberättigad medlem av Digit ry, Nucleus ry, Adamas ry, Machina ry, Asklepio ry, Optima ry, Efficio ry, Fermentus ry, Datateknologerna vid Åbo Akademi rf och Kemistklubben vid Åbo Akademi rf är alltså automatiskt berättigad att delta i TK:s verksamhet!
+Teknologkommissionen har tio medlemmar, nämligen de teknologföreningar som har sin verksamhet i Åbo. Varje röstberättigad medlem av Datateknologerna vid Åbo Akademi rf, Kemistklubben vid Åbo Akademi rf, Digit ry, Nucleus ry, Materiaalitekniikan kilta Adamas ry, Konetekniikan kilta Machina ry, Asklepio ry, Turun yliopiston automaatiotekniikan kilta Optima ry, Tuotantotalouden kilta Efficio ry och Fermentus ry är alltså automatiskt berättigad att delta i TK:s verksamhet!
 
 ### **[Kemistklubben vid Åbo Akademi rf](https://kemistklubben.org/)**
 
-![KK](/logos/logo-kk.png)
+![Kemistklubben](/logos/logo-kk.png)
 
 Kemistklubben vid Åbo Akademi rf är en ämnesförening för både kemi- och processteknik- samt kemistuderande. Föreningen grundades 1923 och således är Kemistklubben den äldsta teknologföreningen i Åbo.
 
-Kemistklubben delar ett kansli med Sigma, Quantum och Biologica i Aurum. Dock kan man oftast träffa medlemmar i TFIF&TEK-lounge Aurum där styrelsen bjuder på kaffe under lunchtiden från måndag till torsdag. Axlar (män) och Stinor (kvinnor), som medlemmar också brukar kallas, kan kännas igen på sina självfärgade ljusgröna (tropical green) halare med en figur på Axel och Stina printade på ryggen. 
+Kemistklubben delar ett kansli med Sigma, Quantum och Biologica i Aurum. Dock kan man oftast träffa medlemmar i TFIF&TEK-lounge Aurum där styrelsen bjuder på kaffe under lunchtiden från måndag till torsdag. Axlar (män) och Stinor (kvinnor), som medlemmar också brukar kallas, kan kännas igen på sina självfärgade ljusgröna (tropical green) halare med en figur på Axel och Stina printade på ryggen.
 
 Traditionella evenemang är t.ex. temasitzar, exkursioner inom- och utomlands, FIA-cup, företagsmässan ASINDA (Axels och Stinas industridag) samt årsfestveckan som kallas också baalveckan. Kemistklubben har kontakter till systerföreningar i Sverige (Kungliga Tekniska Högskolan KTH i Stockholm) och Norge (Høiskolens Chemikerforening HC i Trondheim). Man brukar besöka andra på deras årsfestveckor.
 
@@ -25,11 +25,11 @@ E-post: [kk(at)abo.fi](mailto:kk@abo.fi)
 
 ### **[Datateknologerna vid Åbo Akademi rf](https://datateknologerna.org/)**
 
-![Date](/logos/logo-date.png)
+![DaTe](/logos/logo-date.png)
 
 Datateknologerna vid Åbo Akademi rf är en ämnesförening för datateknikstuderande vid Åbo Akademi och grundades 1999.
 
-Medlemmar kan kännas igen på sina svarta halare med vita tryck och vitt logo på deras maskot Albin på ryggen. DaTes föreningskansli hittas på tredje våningen i Arken där man kan träffa maskoten Albin. Enligt rykten härleds namnet från orden “all binary”. 
+Medlemmar kan kännas igen på sina svarta halare med vita tryck och vitt logo på deras maskot Albin på ryggen. DaTes föreningskansli hittas på tredje våningen i Arken där man kan träffa maskoten Albin. Enligt rykten härleds namnet från orden “all binary”.
 
 Föreningen har olika utskott, såsom DaTörer som upprätthåller andra föreningars hemsidor förutom sina egna. Albins Angels är en klubb ämnad för kvinnliga IT-studerande som samlas en gång i månaden för alkoholfria evenemang såsom filmkvällar eller hantverk. DaTes motionsklubb heter Date Idrotts Klubb DIK. DaTes favoritspel är busskusk och favoritlåt Stronger av Stonebank.
 
@@ -37,15 +37,13 @@ Exempel på föreningens viktiga evenemang är excursioner, sitzar, årsfest och
 
 Hemsidor: [Datateknologerna](https://datateknologerna.org/)
 
-Instagram: @datateknologerna 
+Instagram: @datateknologerna
 
-E-post: [date(at)abo.fi](mailto:date@abo.fi) 
+E-post: [date(at)abo.fi](mailto:date@abo.fi)
 
 ### **[Digit ry](https://digit.fi/)**
 
 ![Digit](/logos/logo-digit.png)
-
-
 
 Digit ry är en ämnesförening för datateknikstuderande vid Åbo universitet och den första teknologföreningen vid Åbo universitet. Digit grundades 1999. I antalet medlemmar är Digit den största teknologföreningen i Åbo.
 
@@ -53,11 +51,11 @@ Medlemmar kan kännas igen på sina svarta halare med vita tryck och gult logo p
 
 Digits klubbverksamhet är aktivt. Bland andra ordnar bordspelklubben, syklubben, filmklubben och e-spelklubben fritidsverksamhet för medlemmarna. Att testa på olika grenar, delta i CampusSport-turneringar och kyykkä är också populära hos medlemmarna. Ett av årets viktigaste evenemang heter Titeenien Taistot när datateknologer från hela Finland samlas ihop. Andra viktiga evenemang är till exempel teknologwappen, årsfester och VM-tävlingar i akademisk kyykkä.
 
-Hemsidor: [Digit ry](https://digit.fi/) 
+Hemsidor: [Digit ry](https://digit.fi/)
 
-Instagram: @digiteekkari 
+Instagram: @digiteekkari
 
-E-post: [digit(at)utu.fi](mailto:hallitus@digit.fi) 
+E-post: [digit(at)utu.fi](mailto:hallitus@digit.fi)
 
 ### **[Nucleus ry](https://nucleus.fi/)**
 
@@ -87,21 +85,21 @@ Medlemmar kan kännas igen på sina ljusblå halare (baby blue) med svarta tryck
 
 Årets viktigaste evenemang är bland annat exkursioner, årsfester, teknologwappen, VM-tävlingar i akademisk kyykkä och Kemiat Kohtaa som samlar ihop systerföreningar inom kemi från hela Finland. Hösten 2025 ska Materiamittelöt arrangeras för materialteknologer i Åbo.
 
-Hemsidor: [Adamas ry](https://www.adamas.fi/) 
+Hemsidor: [Adamas ry](https://www.adamas.fi/)
 
 Instagram: @adamas.ry
 
-E-post: [adamas(at)utu.fi](mailto:adamas@utu.fi) 
+E-post: [adamas(at)utu.fi](mailto:adamas@utu.fi)
 
 ### **[Machina ry](https://machina.fi/)**
 
 ![Machina](/logos/logo-machina.png)
 
-Konetekniikan kilta Machina ry sammankallar alla maskinteknikstuderande vid Åbo universitet. Machina grundades 2020. 
+Konetekniikan kilta Machina ry sammankallar alla maskinteknikstuderande vid Åbo universitet. Machina grundades 2020.
 
 Medlemmar kan kännas igen på sina ljusröda halare med svarta tryck och ett logo på ryggen. Styrelseordförande bär dessutom en frack sydd av halare. Machina delar ett föreningskansli i Agoras källare och där kan man se till exempel halare som hör till andra finländska maskinteknologer.
 
-Årets höjdpunkter för Machina är jäynätävlingar, som föreningens medlemmar har aktivt och framgångsrikt deltagit i, årsfester, KONEsitz och kirkastusjuhlat, dvs kirkkarit, som samlar ihop maskinteknologer från hela Finland.
+Årets höjdpunkter för Machina är jäynätävlingar, som föreningens medlemmar har aktivt och framgångsrikt deltagit i, årsfester, KONEsitz och kirkastusjuhlat, dvs kirkkarit, som samlar ihop maskinteknologer från hela Finland. Som aktiva kyykkäspelare kan man också se Machinas ljusröda halare i VM-tävlingarna i akademisk kyykkä.
 
 Hemsidor: [Machina ry](https://machina.fi/)
 
@@ -129,11 +127,17 @@ E-post: asklepio(at)utu.fi
 
 Optima ry är en ämnesförening för studerande inom automationsteknik vid Åbo universitet. Optima grundades hösten 2023.
 
-Medlemmar kan kännas igen på ljust grå gula halare med svarta tryck och ett logo på ryggen. Optima delar ett föreningskansli med Asklepio i Agoras källare.
+Medlemmar kan kännas igen på beige halare med svarta tryck och ett logo på ryggen. Optima delar ett föreningskansli med Asklepio i Agoras källare.
 
 Tomatsitz har blivit ett traditionellt evenemang redan under de första verksamhetsåren.
 
-### **[Efficio ry](https://https://www.instagram.com/efficio.ry//)**
+Hemsidor: [Optima ry](https://optimary.fi/website/etusivu/)
+
+Instagram: @optima.ry
+
+E-post: [optima(at)utu.fi](mailto:optima@utu.fi)
+
+### **[Efficio ry](www.efficio.fi)**
 
 ![Efficio](/logos/efficion-logo-bw.png)
 
@@ -141,14 +145,15 @@ Officiellt Turun yliopiston tuotantotalouden opiskelijoiden kilta Efficio ry är
 
 Medlemmar kan kännas igen på sina mörkgröna halare med vita tryck.
 
-Hemsidor: [efficio ry](https://www.efficio.fi/) 
+Hemsidor: [efficio ry](https://www.efficio.fi/)
 
-Instagram: @efficio.ry 
-E-post: [hallitus(at)efficio.fi](mailto:hallitus@efficio.fi) 
+Instagram: @efficio.ry
 
-### **[Fermentus ry](https://www.instagram.com/fermentus.ry/)**
+E-post: [hallitus(at)efficio.fi](mailto:hallitus@efficio.fi)
 
-![Fermentus](/logos/logo-fermentus.png)
+### **[Fermentus ry](https://www.fermentus.fi/)**
+
+![Fermentus](/logos/logo-fermentus.svg)
 
 Fermentus ry är en ämnesförening för studerande inom livsmedelsteknik vid Åbo universitet. Föreningen grundades våren 2025.
 

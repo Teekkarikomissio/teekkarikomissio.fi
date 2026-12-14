@@ -54,10 +54,12 @@ If you push your own branch, Netlify will create a preview version of the site s
 ## Adding a language
 
 If you want to add a new spoken language, you can add a new dictionary for texts under `/dictionaries/your-language.json`. Then modify the following files:
+
 - `i18n-config.ts`
 - `Navbar.tsx`
 
 And to get full route translations working:
+
 - `next.config.ts`
 - `netlify.toml` (If you stick with Netlify)
 
